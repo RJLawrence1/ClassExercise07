@@ -1,6 +1,7 @@
 using UnityEngine;
 public class PlayerInteraction : MonoBehaviour
 {
+    [SerializeField] float currentSpeed = 5f;
     private TargetController target;
     public float currentAngle = 350f;
     public float targetAngle = 10f;
@@ -29,5 +30,7 @@ public class PlayerInteraction : MonoBehaviour
         float targetAngle = Mathf.Atan2(directionTotarget.y, directionTotarget.x);
         float rotationDifference = Mathf.DeltaAngle(currentAngle, targetAngle);
         Debug.Log(rotationDifference);
+        Vector2 moveDirection = new Vector2(Mathf.Cos(rotationDifference), Mathf.Sin(rotationDifference));
+        transform.Translate(moveDirection * currentSpeed);
     }
 }
