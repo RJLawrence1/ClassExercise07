@@ -373,6 +373,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8f98e283b0c4ec64daf1e99e54af4cea, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerInteraction
+  currentSpeed: 5
   currentAngle: 350
   targetAngle: 10
 --- !u!61 &1106824240
